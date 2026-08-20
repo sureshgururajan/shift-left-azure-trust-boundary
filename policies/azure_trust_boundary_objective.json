@@ -1,0 +1,16 @@
+{
+  "title": "Production Azure Storage Trust Boundary Policy Objective",
+  "scope": "Production Resource Groups",
+  "rules": [
+    {
+      "id": "RULE-AZURE-TB-01",
+      "description": "Prevent Azure Storage Accounts in Production Resource Groups from allowing unrestricted public network ingress.",
+      "required_controls": {
+        "publicNetworkAccess": "Disabled",
+        "networkAcls.defaultAction": "Deny"
+      },
+      "allowed_exceptions_ref": "policies/exception_manifest.json",
+      "enforcement_layer": "Azure Storage Account Network Rules & Private Endpoints"
+    }
+  ]
+}

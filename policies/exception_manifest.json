@@ -1,0 +1,12 @@
+{
+  "approved_exceptions": [
+    {
+      "id": "EXC-AZURE-2026-01",
+      "approved_storage_account": "stvendoranalytics01",
+      "vendor_name": "Approved Azure Analytics Vendor",
+      "reason": "Production telemetry export to vendor analytics workspace",
+      "approved_by": "Security Architecture Team",
+      "status": "ACTIVE"
+    }
+  ]
+}
